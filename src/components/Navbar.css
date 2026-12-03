@@ -1,0 +1,170 @@
+/* src/components/Navbar.css */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 8%;
+  background: rgba(231, 235, 239, 0.88);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid #CBD5E1;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-sizing: border-box;
+}
+
+.nav-brand a {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  gap: 10px;
+}
+
+.nav-logo {
+  height: 32px;
+  width: auto;
+  object-fit: contain;
+}
+
+.brand-text {
+  font-family: 'Poppins', 'Inter', 'Segoe UI', sans-serif;
+  font-size: 1.45rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+.brand-bric {
+  color: #1E3A5F;
+}
+
+.brand-dev {
+  color: #E8883C;
+}
+
+/* Enlaces en escritorio */
+.nav-links {
+  display: flex;
+  flex-direction: row;
+  list-style: none;
+  gap: 28px;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  display: flex;
+  align-items: center;
+}
+
+.nav-links a {
+  color: #1E3A5F;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.98rem;
+  transition: color 0.25s ease;
+  position: relative;
+  padding: 5px 0;
+}
+
+/* Hover y enlace activo */
+.nav-links a:hover,
+.nav-links a.active {
+  color: #E8883C;
+}
+
+.nav-links a.active::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: #E8883C;
+  border-radius: 2px;
+}
+
+/* Botón Contactos */
+.nav-links a.nav-btn {
+  background: #E8883C;
+  color: #FFFFFF;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 700;
+  transition: background-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.nav-links a.nav-btn:hover,
+.nav-links a.nav-btn.active {
+  background: #D4762C;
+  color: #FFFFFF;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(232, 136, 60, 0.25);
+}
+
+.nav-links a.nav-btn.active::after {
+  display: none;
+}
+
+/* Icono hamburguesa (oculto en PC) */
+.menu-icon {
+  display: none;
+  color: #1E3A5F;
+  font-size: 1.65rem;
+  cursor: pointer;
+  z-index: 1100;
+  transition: color 0.25s ease;
+}
+
+.menu-icon.open {
+  color: #E8883C;
+}
+
+/* ==========================================================================
+   RESPONSIVE: Tablets y Celulares
+   ========================================================================== */
+@media screen and (max-width: 768px) {
+  .navbar {
+    padding: 14px 5%;
+  }
+
+  .menu-icon {
+    display: block;
+  }
+
+  .nav-links {
+    background: #F3F5F8;
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 75%;
+    max-width: 320px;
+    height: 100vh;
+    -webkit-backdrop-filter: blur(15px);
+    backdrop-filter: blur(15px);
+    border-left: 1px solid #CBD5E1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    transition: right 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: -10px 0 30px rgba(30, 58, 95, 0.12);
+  }
+
+  .nav-links.active {
+    right: 0;
+  }
+
+  .nav-links a {
+    font-size: 1.15rem;
+  }
+
+  .nav-links a.nav-btn {
+    width: auto;
+    min-width: 160px;
+    text-align: center;
+    padding: 12px 28px;
+  }
+}

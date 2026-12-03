@@ -1,0 +1,691 @@
+/* ==========================================================================
+   VARIABLES DE MARCA - BRICDEV (TEMA CLARO)
+   ========================================================================== */
+:root {
+  --bric-blue: #1E3A5F;         /* Azul corporativo principal del logo */
+  --bric-blue-dark: #13263E;    /* Azul profundo para textos fuertes y hover */
+  --bric-blue-light: #2E568A;   /* Azul medio para bordes e íconos */
+  --bric-orange: #E8883C;       /* Naranja vibrante principal del logo */
+  --bric-orange-hover: #D4762C; /* Naranja más firme al pasar el cursor */
+  --bg-light-main: #E7EBEF;     /* Gris azulado suave: descansa la vista */
+  --bg-light-alt: #DCE2EA;      /* Tono alterno sutil entre secciones */
+  --card-bg: #F3F5F8;           /* Superficie de tarjeta sin brillo excesivo */
+  --text-dark: #0F172A;         /* Texto principal de alta legibilidad */
+  --text-muted: #475569;        /* Texto secundario */
+  --border-subtle: #CBD5E1;     /* Borde definido pero suave */
+}
+
+/* ==========================================================================
+   1. CONTENEDOR RAÍZ Y CONFIGURACIÓN GLOBAL
+   ========================================================================== */
+.home-container {
+  width: 100%;
+  min-height: 100vh;
+  background: var(--bg-light-main);
+  color: var(--text-dark);
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  position: relative;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.accent {
+  color: var(--bric-orange);
+}
+
+/* ==========================================================================
+   2. HERO SECTION (Cabecera principal)
+   ========================================================================== */
+.hero-section {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  padding: 60px 0; /* 0 a los lados para evitar asimetrías por padding */
+  margin: 0 auto;
+  box-sizing: border-box;
+  background:
+    radial-gradient(circle at 50% 45%, rgba(30, 58, 95, 0.10) 0%, transparent 65%),
+    linear-gradient(180deg, var(--bg-light-main) 0%, var(--bg-light-alt) 100%);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1100px;
+  padding: 0 20px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero-brand-wrapper {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin: 0 auto 14px;
+}
+
+.hero-logo-vertical {
+  display: block;
+  margin: 0 auto;
+  width: 120px;
+  height: auto;
+  object-fit: contain;
+}
+
+.hero-title {
+  width: 100%;
+  text-align: center;
+  margin: 0 auto;
+  padding-left: 0.06em; /* Compensación óptica sutil por el peso de la "B" inicial */
+}
+
+/* "Bric" en el azul corporativo del logo */
+.brand-bric {
+  color: var(--bric-blue);
+}
+
+/* "Dev" en el naranja exacto de la D en el isotipo */
+.brand-dev {
+  color: var(--bric-orange);
+}
+
+.hero-tagline {
+  font-size: 1.15rem;
+  color: var(--text-muted);
+  margin: 14px 0 24px;
+  letter-spacing: 0.4px;
+}
+
+.separator {
+  color: var(--bric-orange);
+  padding: 0 10px;
+  font-weight: 700;
+}
+
+.hero-btns {
+  margin-top: 12px;
+  display: flex;
+  gap: 18px;
+  justify-content: center;
+}
+
+.btn-primary {
+  background: var(--bric-orange);
+  color: #FFFFFF;
+  padding: 13px 32px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 700;
+  transition: all 0.25s ease;
+  border: 1.5px solid var(--bric-orange);
+}
+
+.btn-primary:hover {
+  background: var(--bric-orange-hover);
+  border-color: var(--bric-orange-hover);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(232, 136, 60, 0.28);
+}
+
+.btn-secondary {
+  background: #FFFFFF;
+  border: 1.5px solid var(--bric-blue);
+  color: var(--bric-blue);
+  padding: 13px 32px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 700;
+  transition: all 0.25s ease;
+}
+
+.btn-secondary:hover {
+  background: var(--bric-blue);
+  color: #FFFFFF;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(30, 58, 95, 0.2);
+}
+
+/* ==========================================================================
+   3. TRUST BANNER
+   ========================================================================== */
+.trust-banner {
+  padding: 22px 20px;
+  background: var(--bric-blue);
+  text-align: center;
+}
+
+.trust-banner p {
+  color: #FFFFFF;
+  font-size: 0.9rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* ==========================================================================
+   4. HOME SUMMARY (Tarjetas de servicios resumidos)
+   ========================================================================== */
+.summary-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 44px 32px;
+}
+
+.summary-grid {
+  width: 100%;
+  max-width: 1160px;
+  margin: 0 auto;
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  box-sizing: border-box;
+}
+
+.summary-card {
+  background: var(--card-bg);
+  padding: 42px 30px;
+  border-radius: 20px;
+  border: 1px solid var(--border-subtle);
+  box-shadow: 0 8px 22px rgba(30, 58, 95, 0.06);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  transform: translateY(0) scale(1);
+  will-change: transform;
+  transition:
+    transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.28s ease,
+    box-shadow 0.28s ease,
+    background-color 0.28s ease;
+}
+
+.summary-card:hover {
+  transform: translateY(-7px) scale(1.025);
+  border-color: var(--bric-orange);
+  background-color: #F8FAFC;
+  box-shadow: 0 20px 36px rgba(30, 58, 95, 0.14);
+}
+
+.summary-icon {
+  font-size: 2.8rem !important;
+  color: var(--bric-blue) !important;
+  margin-bottom: 16px;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), color 0.28s ease;
+}
+
+.summary-card:hover .summary-icon {
+  color: var(--bric-orange) !important;
+  transform: scale(1.08);
+}
+.card-tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.4px;
+  color: var(--bric-blue);
+  background: rgba(30, 58, 95, 0.09);
+  padding: 5px 14px;
+  border-radius: 999px;
+  margin-bottom: 16px;
+}
+.summary-card:hover .card-tag {
+  background: rgba(232, 136, 60, 0.14);
+  color: var(--bric-orange-hover);
+}
+
+.summary-card h3 {
+  color: var(--bric-blue-dark);
+  font-size: 1.35rem;
+  font-weight: 800;
+  margin: 0 0 12px;
+}
+
+.summary-card p {
+  color: var(--text-muted);
+  font-size: 0.96rem;
+  line-height: 1.6;
+  margin: 0 0 24px;
+  flex-grow: 1; /* Mantiene alineados los enlaces de abajo aunque un texto tenga 1 línea más */
+}
+
+.summary-link {
+  color: var(--bric-orange-hover);
+  text-decoration: none;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: gap 0.2s ease, color 0.2s ease;
+}
+
+.summary-link:hover {
+  color: var(--bric-blue);
+  gap: 12px;
+}
+
+/* ==========================================================================
+   5. WORK PROCESS (Pasos 01, 02, 03)
+   ========================================================================== */
+.work-process {
+  padding: 90px 20px;
+  text-align: center;
+  background: var(--bg-light-alt);
+}
+
+.process-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 28px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.process-step {
+  flex: 1;
+  min-width: 250px;
+  background: #FFFFFF;
+  padding: 32px 24px;
+  border-radius: 16px;
+  border: 1px solid var(--border-subtle);
+  box-shadow: 0 6px 18px rgba(30, 58, 95, 0.04);
+}
+
+.step-number {
+  font-size: 2.5rem;
+  font-weight: 900;
+  color: var(--bric-orange);
+  margin-bottom: 8px;
+}
+
+.process-step h3 {
+  color: var(--bric-blue);
+  margin-bottom: 10px;
+}
+
+.process-step p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+/* ==========================================================================
+   6. STATS SECTION (Números y eficiencia)
+   ========================================================================== */
+.stats-section {
+  padding: 80px 20px;
+  background: var(--bric-blue);
+  color: #FFFFFF;
+}
+
+.stats-grid {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  max-width: 1100px;
+  margin: 0 auto;
+  gap: 40px;
+}
+
+.stat-item {
+  text-align: center;
+}
+
+.stat-item h2 {
+  font-size: 3.5rem;
+  color: var(--bric-orange);
+  margin: 0;
+  font-weight: 900;
+}
+
+.stat-item p {
+  color: #E2E8F0;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 0.85rem;
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   7. TECH STACK (Tecnologías usadas)
+   ========================================================================== */
+.tech-stack {
+  padding: 95px 20px;
+  background: var(--bg-light-main);
+  text-align: center;
+}
+
+.section-title {
+  font-size: 2.4rem;
+  font-weight: 800;
+  color: var(--bric-blue-dark);
+  margin-bottom: 50px;
+  text-align: center;
+}
+
+.tech-icons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 45px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.tech-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  transition: transform 0.3s ease;
+}
+
+.tech-item:hover {
+  transform: translateY(-8px);
+}
+
+.tech-icon {
+  font-size: 3.4rem;
+  color: var(--bric-blue-light);
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.tech-item:hover .tech-icon {
+  color: var(--bric-orange);
+}
+
+.tech-item span {
+  color: var(--text-dark);
+  font-weight: 700;
+  font-size: 0.9rem;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+.tech-icon-multi {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tech-icon-mini {
+  position: absolute;
+  bottom: -4px;
+  right: -4px;
+  font-size: 1.4rem;
+  color: var(--bric-orange);
+  background: #FFFFFF;
+  border-radius: 50%;
+  padding: 2px;
+}
+
+/* ==========================================================================
+   8. FAQ SECTION (Preguntas frecuentes)
+   ========================================================================== */
+.faq-section {
+  padding: 95px 24px;
+  background: var(--bg-light-alt);
+  box-sizing: border-box;
+}
+.faq-grid {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  box-sizing: border-box;
+}
+.faq-item {
+  background: var(--card-bg);
+  padding: 30px 28px;
+  border-radius: 18px;
+  border: 1px solid var(--border-subtle);
+  border-left: 5px solid var(--bric-orange);
+  box-shadow: 0 6px 18px rgba(30, 58, 95, 0.05);
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+.faq-item:hover {
+  transform: translateY(-4px);
+  border-color: var(--bric-orange);
+  box-shadow: 0 12px 26px rgba(30, 58, 95, 0.1);
+}
+
+.faq-item h4 {
+  color: var(--bric-blue-dark);
+  margin: 0 0 10px;
+  font-size: 1.08rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.faq-bullet {
+  color: var(--bric-orange);
+  font-size: 0.85rem;
+  flex-shrink: 0; /* Evita que la flecha se aplaste si el título baja a dos líneas */
+}
+
+.faq-item p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* ==========================================================================
+   9. FINAL CTA (Llamado a la acción final)
+   ========================================================================== */
+.final-cta {
+  padding: 95px 20px;
+  text-align: center;
+  background: var(--bg-light-main);
+}
+
+.cta-box {
+  background: linear-gradient(135deg, var(--bric-blue) 0%, var(--bric-blue-dark) 100%);
+  padding: 75px 40px;
+  border-radius: 30px;
+  border: 2px solid rgba(232, 136, 60, 0.5);
+  box-shadow: 0 20px 45px rgba(30, 58, 95, 0.18);
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.cta-box h2 {
+  font-size: clamp(2rem, 5vw, 2.9rem);
+  margin-bottom: 18px;
+  color: #FFFFFF;
+}
+
+.cta-box p {
+  color: #E2E8F0;
+  font-size: 1.15rem;
+  margin-bottom: 36px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.btn-primary.large {
+  padding: 18px 45px;
+  font-size: 1.1rem;
+  display: inline-block;
+}
+
+/* ==========================================================================
+   10. FOOTER (Cierre de página)
+   ========================================================================== */
+.home-footer {
+  padding: 55px 20px;
+  text-align: center;
+  background: var(--bg-light-alt);
+  border-top: 1px solid var(--border-subtle);
+}
+
+.footer-line {
+  width: 60px;
+  height: 3px;
+  background: var(--bric-orange);
+  margin: 0 auto 22px;
+  border-radius: 2px;
+}
+
+.home-footer p {
+  color: var(--text-muted);
+  font-size: 0.88rem;
+  margin: 5px 0;
+}
+
+.footer-location {
+  color: var(--bric-blue) !important;
+  font-weight: 700;
+}
+
+/* ==========================================================================
+   11. RESPONSIVO (Móviles y Tablets)
+   ========================================================================== */
+@media (max-width: 768px) {
+  .hero-section {
+    min-height: 85vh;
+    padding: 75px 20px;
+  }
+
+  .hero-logo-vertical {
+    width: 96px;
+  }
+
+  .hero-tagline {
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+
+  .hero-btns {
+    flex-direction: column;
+    width: 100%;
+    max-width: 300px;
+    gap: 14px;
+  }
+
+  .btn-primary, .btn-secondary {
+    width: 100%;
+    text-align: center;
+    box-sizing: border-box;
+  }
+
+  .section-title {
+    font-size: 1.9rem;
+    margin-bottom: 35px;
+  }
+
+.home-summary {
+  width: 100%;
+  padding: 90px 24px;
+  background: var(--bg-light-main);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+}
+  .stats-grid {
+    gap: 35px;
+    flex-direction: column;
+  }
+
+  .stat-item h2 {
+    font-size: 2.8rem;
+  }
+
+  .tech-icons {
+    gap: 28px;
+  }
+
+  .tech-icon {
+    font-size: 2.6rem;
+  }
+
+  .cta-box {
+    padding: 45px 22px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .cta-box h2 {
+    font-size: 1.65rem;
+    line-height: 1.3;
+  }
+
+  .cta-box p {
+    font-size: 1rem;
+    margin-bottom: 28px;
+  }
+
+  .btn-primary.large {
+    display: block;
+    width: 100%;
+    padding: 16px 20px;
+    font-size: 1rem;
+    box-sizing: border-box;
+  }
+
+  .faq-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .faq-item {
+    padding: 22px 20px;
+  }
+  .summary-grid {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  }
+}
+
+@media (max-width: 380px) {
+  .hero-title {
+    font-size: 2.4rem;
+  }
+
+  .hero-logo-vertical {
+    width: 84px;
+  }
+
+  .hero-tagline {
+    font-size: 0.9rem;
+  }
+
+  .cta-box h2 {
+    font-size: 1.4rem;
+  }
+}
+
+[data-aos], .motion-element {
+  max-width: 100%;
+}

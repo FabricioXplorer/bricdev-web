@@ -1,0 +1,56 @@
+.main-wrapper {
+  background-color: #050505; /* Fondo casi negro como el logo */
+  color: white;
+  min-height: 100vh;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 10%;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+.nav-logo {
+  height: 50px;
+}
+
+.text-accent {
+  color: #f59e0b; /* El naranja de tus hexágonos superiores */
+}
+
+.hero {
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.title {
+  font-size: 4rem;
+  letter-spacing: 2px;
+}
+
+.project-card {
+  background: linear-gradient(145deg, #0a0a0a, #155b6633); /* Un toque del turquesa del logo */
+  border: 1px solid #155b66;
+  border-radius: 15px;
+  padding: 2rem;
+  width: 80%;
+  margin: 20px auto;
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(21, 91, 102, 0.4);
+}
+
+.btn-contact {
+  background-color: #f59e0b;
+  color: black;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}

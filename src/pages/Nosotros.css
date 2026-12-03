@@ -1,0 +1,228 @@
+/* ==========================================================================
+   NOSOTROS - BRICDEV (TEMA CLARO SUAVE)
+   ========================================================================== */
+.nosotros-container {
+  min-height: 100vh;
+  background-color: #E7EBEF;
+  color: #0F172A;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  box-sizing: border-box;
+}
+.big-icon-wrap {
+  width: 112px;
+  height: 112px;
+  margin: 0 auto 20px;
+  border-radius: 24px;
+  background: #E7EBEF;
+  border: 1px solid #CBD5E1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  box-sizing: border-box;
+}
+
+.nosotros-logo-img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.brand-bric {
+  color: #1E3A5F;
+}
+
+.brand-dev {
+  color: #E8883C;
+}
+
+.nosotros-container .accent {
+  color: #E8883C;
+}
+
+/* --- HERO DE LA PÁGINA --- */
+.nosotros-hero {
+  text-align: center;
+  padding: 75px 24px 55px;
+  background:
+    radial-gradient(circle at 50% 30%, rgba(30, 58, 95, 0.08) 0%, transparent 65%),
+    linear-gradient(180deg, #E7EBEF 0%, #DCE2EA 100%);
+  border-bottom: 1px solid #CBD5E1;
+}
+
+.nosotros-badge {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+  color: #1E3A5F;
+  background: rgba(30, 58, 95, 0.09);
+  padding: 6px 16px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+
+.nosotros-hero h1 {
+  font-family: 'Poppins', 'Inter', 'Segoe UI', sans-serif;
+  font-size: clamp(2.2rem, 4.8vw, 3.1rem);
+  font-weight: 800;
+  color: #13263E;
+  margin: 0 0 12px;
+}
+
+.hero-tagline {
+  color: #475569;
+  font-size: 1.08rem;
+  margin: 0 auto;
+  max-width: 620px;
+  line-height: 1.6;
+}
+
+/* --- CONTENIDO PRINCIPAL --- */
+.nosotros-content {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 70px 24px 90px;
+  box-sizing: border-box;
+}
+
+.nosotros-grid {
+  display: grid;
+  grid-template-columns: 1.35fr 0.85fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.nosotros-text h2 {
+  font-family: 'Poppins', 'Inter', 'Segoe UI', sans-serif;
+  font-size: 1.85rem;
+  font-weight: 800;
+  color: #13263E;
+  margin: 0 0 14px;
+}
+
+.nosotros-text h2:not(:first-child) {
+  margin-top: 34px;
+}
+
+.nosotros-text p {
+  color: #475569;
+  line-height: 1.75;
+  font-size: 1.02rem;
+  margin: 0 0 18px;
+}
+
+.nosotros-text p strong {
+  color: #1E3A5F;
+}
+
+/* --- LISTA DE VALORES --- */
+.valores-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 28px;
+}
+
+.valor-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 20px;
+  background: #F3F5F8;
+  border-radius: 14px;
+  border: 1px solid #CBD5E1;
+  border-left: 4px solid #E8883C;
+  box-shadow: 0 4px 14px rgba(30, 58, 95, 0.04);
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.valor-item:hover {
+  transform: translateX(6px);
+  border-color: #E8883C;
+  box-shadow: 0 10px 22px rgba(30, 58, 95, 0.09);
+}
+
+.valor-icon {
+  color: #E8883C;
+  font-size: 1.15rem;
+  flex-shrink: 0;
+}
+
+.valor-item span {
+  color: #1E293B;
+  font-size: 0.96rem;
+  line-height: 1.5;
+}
+
+.valor-item strong {
+  color: #13263E;
+}
+
+/* --- TARJETA LATERAL (DERECHA) --- */
+.nosotros-card-side {
+  background: #F3F5F8;
+  padding: 46px 32px;
+  border-radius: 24px;
+  border: 1px solid #CBD5E1;
+  text-align: center;
+  box-shadow: 0 12px 28px rgba(30, 58, 95, 0.07);
+}
+
+.big-icon-wrap {
+  width: 96px;
+  height: 96px;
+  margin: 0 auto 20px;
+  border-radius: 24px;
+  background: rgba(30, 58, 95, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.big-icon {
+  font-size: 3.2rem;
+  color: #E8883C;
+}
+
+.nosotros-card-side h3 {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #13263E;
+  margin: 0 0 6px;
+}
+
+.side-location {
+  font-weight: 700;
+  color: #1E3A5F;
+  font-size: 0.88rem;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  margin: 0 0 14px;
+}
+
+.side-desc {
+  color: #475569;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 900px) {
+  .nosotros-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .nosotros-card-side {
+    order: -1;
+    padding: 36px 24px;
+  }
+
+  .nosotros-text {
+    text-align: left;
+  }
+}
