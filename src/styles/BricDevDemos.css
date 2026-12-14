@@ -1,0 +1,1650 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
+
+.bricdev-demos-root {
+  --navy: #142654;
+  --cyan: #00a8d6;
+  --cyan-dark: #0082a8;
+  --amber: #f59e0b;
+  --amber-hover: #fbbf24;
+  --terracotta: #9a543c;
+  --terracotta-hover: #7f432f;
+  --bg-page: #f4f7fb;
+  --bg-surface: #ffffff;
+  --bg-muted: #f8fafc;
+  --border-subtle: #e2e8f0;
+  --text-main: #142654;
+  --text-muted: #475569;
+
+  min-height: 100vh;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  box-sizing: border-box;
+}
+
+.bricdev-demos-root *,
+.bricdev-demos-root *::before,
+.bricdev-demos-root *::after {
+  box-sizing: border-box;
+}
+
+.bricdev-font-display {
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+}
+
+/* Header & Switcher */
+.bricdev-demos-header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background-color: var(--navy);
+  color: #ffffff;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 4px 14px rgba(20, 38, 84, 0.14);
+}
+
+.bricdev-demos-header-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+@media (min-width: 1024px) {
+  .bricdev-demos-header-inner {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 32px;
+  }
+}
+
+.bricdev-brand-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.bricdev-brand-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background-color: var(--cyan);
+  color: var(--navy);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.bricdev-brand-title-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.bricdev-brand-name {
+  font-size: 1.125rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.bricdev-brand-pill {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  color: #fde68a;
+  background-color: rgba(245, 158, 11, 0.18);
+  border: 1px solid rgba(252, 211, 77, 0.35);
+  padding: 2px 10px;
+  border-radius: 999px;
+}
+
+.bricdev-brand-subtitle {
+  margin: 2px 0 0;
+  font-size: 0.75rem;
+  color: #cbd5e1;
+}
+
+.bricdev-demo-nav {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+
+@media (min-width: 640px) {
+  .bricdev-demo-nav {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .bricdev-demo-nav {
+    display: flex;
+    align-items: center;
+  }
+}
+
+.bricdev-demo-tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #f1f5f9;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.bricdev-demo-tab:hover {
+  background-color: rgba(255, 255, 255, 0.18);
+}
+
+.bricdev-demo-tab.is-active {
+  background-color: var(--cyan);
+  color: var(--navy);
+  box-shadow: 0 0 0 2px rgba(252, 211, 77, 0.75);
+}
+
+.bricdev-demo-tab-icon {
+  width: 16px;
+  height: 16px;
+  color: #fcd34d;
+  flex-shrink: 0;
+}
+
+.bricdev-demo-tab.is-active .bricdev-demo-tab-icon {
+  color: var(--navy);
+}
+
+/* Main Layout */
+.bricdev-demos-main {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 24px 16px 64px;
+}
+
+@media (min-width: 640px) {
+  .bricdev-demos-main {
+    padding: 28px 24px 72px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .bricdev-demos-main {
+    padding: 32px 32px 80px;
+  }
+}
+
+.bricdev-demo-section {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.bricdev-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(20, 38, 84, 0.05);
+}
+
+@media (min-width: 640px) {
+  .bricdev-card {
+    padding: 24px;
+  }
+}
+
+.bricdev-banner-top {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+@media (min-width: 768px) {
+  .bricdev-banner-top {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.bricdev-tag-cyan {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: rgba(0, 168, 214, 0.12);
+  color: var(--cyan-dark);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 999px;
+}
+
+.bricdev-tag-amber {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: rgba(245, 158, 11, 0.16);
+  color: #92400e;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 999px;
+}
+
+.bricdev-h1 {
+  margin: 8px 0 4px;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--navy);
+  line-height: 1.2;
+}
+
+@media (min-width: 640px) {
+  .bricdev-h1 {
+    font-size: 1.875rem;
+  }
+}
+
+.bricdev-lead {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  max-width: 680px;
+  line-height: 1.5;
+}
+
+/* Role Switcher & KPIs (Demo 1) */
+.bricdev-role-box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+@media (min-width: 640px) {
+  .bricdev-role-box {
+    align-items: flex-end;
+  }
+}
+
+.bricdev-role-label {
+  font-size: 0.6875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #64748b;
+}
+
+.bricdev-segmented {
+  display: inline-flex;
+  background-color: #f1f5f9;
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  padding: 4px;
+}
+
+.bricdev-segmented-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.75rem;
+  font-weight: 600;
+  background: transparent;
+  color: var(--text-muted);
+}
+
+.bricdev-segmented-btn.active-navy {
+  background-color: var(--navy);
+  color: #ffffff;
+}
+
+.bricdev-segmented-btn.active-cyan {
+  background-color: var(--cyan);
+  color: var(--navy);
+}
+
+.bricdev-kpi-grid {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+@media (min-width: 640px) {
+  .bricdev-kpi-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.bricdev-kpi-item {
+  background-color: var(--bg-muted);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  padding: 14px;
+}
+
+.bricdev-kpi-item.is-highlight {
+  background-color: rgba(0, 168, 214, 0.1);
+  border-color: rgba(0, 168, 214, 0.35);
+}
+
+.bricdev-kpi-label {
+  margin: 0;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #64748b;
+}
+
+.bricdev-kpi-value {
+  margin: 6px 0 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.bricdev-kpi-value.is-green {
+  color: #047857;
+}
+
+.bricdev-kpi-value.is-amber {
+  color: #d97706;
+}
+
+.bricdev-kpi-sub {
+  font-size: 0.75rem;
+  font-weight: 400;
+  color: #64748b;
+}
+
+.bricdev-feedback-bar {
+  margin-top: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  background-color: #fffbeb;
+  border: 1px solid #fcd34d;
+  color: #451a03;
+  border-radius: 12px;
+  padding: 10px 14px;
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+
+.bricdev-link-btn {
+  background: none;
+  border: none;
+  color: #92400e;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* 12-Column Split Grid */
+.bricdev-split-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+@media (min-width: 1024px) {
+  .bricdev-split-grid {
+    grid-template-columns: repeat(12, 1fr);
+  }
+
+  .bricdev-col-7 {
+    grid-column: span 7 / span 7;
+  }
+
+  .bricdev-col-5 {
+    grid-column: span 5 / span 5;
+  }
+}
+
+.bricdev-panel-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.bricdev-h2 {
+  margin: 0;
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.bricdev-filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.bricdev-filter-chip {
+  border: none;
+  border-radius: 8px;
+  padding: 5px 10px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+  background-color: #f1f5f9;
+  color: var(--text-muted);
+}
+
+.bricdev-filter-chip.is-active {
+  background-color: var(--navy);
+  color: #ffffff;
+}
+
+.bricdev-rooms-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+@media (min-width: 640px) {
+  .bricdev-rooms-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.bricdev-room-card {
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  padding: 14px;
+  background-color: #ffffff;
+  cursor: pointer;
+}
+
+.bricdev-room-card.is-selected {
+  border-color: var(--cyan);
+  background-color: rgba(0, 168, 214, 0.04);
+  box-shadow: 0 0 0 2px rgba(0, 168, 214, 0.25);
+}
+
+.bricdev-room-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.bricdev-room-name {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.bricdev-room-meta {
+  margin: 2px 0 0;
+  font-size: 0.75rem;
+  color: #64748b;
+}
+
+.bricdev-status-badge {
+  font-size: 0.6875rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+}
+
+.st-disponible {
+  background-color: #d1fae5;
+  color: #065f46;
+  border-color: #a7f3d0;
+}
+
+.st-ocupada {
+  background-color: #ffe4e6;
+  color: #9f1239;
+  border-color: #fecdd3;
+}
+
+.st-reservada {
+  background-color: rgba(0, 168, 214, 0.15);
+  color: #007799;
+  border-color: rgba(0, 168, 214, 0.35);
+}
+
+.st-mantenimiento {
+  background-color: #fef3c7;
+  color: #92400e;
+  border-color: #fde68a;
+}
+
+.bricdev-room-foot {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #f1f5f9;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.bricdev-release-btn {
+  margin-top: 10px;
+  background-color: #f8fafc;
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  padding: 4px 10px;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  color: var(--navy);
+  cursor: pointer;
+}
+
+/* Forms & Inputs */
+.bricdev-mode-toggle {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  background-color: #f1f5f9;
+  padding: 4px;
+  border-radius: 12px;
+  margin: 14px 0;
+}
+
+.bricdev-mode-btn {
+  border: none;
+  border-radius: 8px;
+  padding: 8px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+  background: transparent;
+  color: var(--text-muted);
+}
+
+.bricdev-mode-btn.active-navy {
+  background-color: var(--navy);
+  color: #ffffff;
+}
+
+.bricdev-mode-btn.active-cyan {
+  background-color: var(--cyan);
+  color: var(--navy);
+}
+
+.bricdev-form-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.bricdev-form-row-2 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+@media (min-width: 640px) {
+  .bricdev-form-row-2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.bricdev-label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.bricdev-input,
+.bricdev-select {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  padding: 8px 12px;
+  font-size: 0.875rem;
+  color: var(--navy);
+  background-color: #ffffff;
+}
+
+.bricdev-btn-amber {
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: var(--amber);
+  color: var(--navy);
+  border: none;
+  border-radius: 12px;
+  padding: 10px 16px;
+  font-size: 0.875rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.bricdev-btn-navy {
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: var(--navy);
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  padding: 11px 16px;
+  font-size: 0.875rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* ==========================================================================
+/* ==========================================================================
+   DEMO 2: CATÁLOGO DIGITAL ESTILO VITRINA REAL + DRAWER CARRITO
+   ========================================================================== */
+.cat-store-shell {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 24px 20px 32px;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+}
+
+@media (min-width: 768px) {
+  .cat-store-shell {
+    padding: 28px 32px 40px;
+  }
+}
+
+.cat-store-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.cat-store-title {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #1e293b;
+}
+
+.cat-toolbar {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  padding: 12px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 14px;
+  background-color: #ffffff;
+  margin-bottom: 24px;
+}
+
+@media (min-width: 768px) {
+  .cat-toolbar {
+    grid-template-columns: 1.5fr 1fr 1fr;
+  }
+}
+
+.cat-search-field {
+  position: relative;
+}
+
+.cat-search-field svg {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 16px;
+  height: 16px;
+  color: #64748b;
+}
+
+.cat-search-field input,
+.cat-filter-select {
+  width: 100%;
+  height: 40px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 0.875rem;
+  color: #1e293b;
+  background-color: #ffffff;
+}
+
+.cat-search-field input {
+  padding: 0 12px 0 36px;
+}
+
+.cat-filter-select {
+  padding: 0 12px;
+  text-align: center;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/* Botones de categoría y buscador complementario */
+.bricdev-cat-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.bricdev-cat-pill {
+  appearance: none;
+  -webkit-appearance: none;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 7px 12px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.2;
+  cursor: pointer;
+  background-color: #f1f5f9;
+  color: var(--navy);
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.bricdev-cat-pill:hover {
+  background-color: #e2e8f0;
+}
+
+.bricdev-cat-pill.is-active {
+  background-color: var(--navy);
+  border-color: var(--navy);
+  color: #ffffff;
+}
+
+.bricdev-search-wrap {
+  position: relative;
+  margin-top: 16px;
+  width: 100%;
+}
+
+.bricdev-search-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 16px;
+  height: 16px;
+  color: #64748b;
+  pointer-events: none;
+}
+
+.bricdev-search-input {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  border: 1px solid #cbd5e1;
+  background-color: #f8fafc;
+  border-radius: 12px;
+  padding: 10px 14px 10px 38px;
+  font-size: 0.875rem;
+  color: var(--navy);
+}
+
+.bricdev-search-input:focus {
+  outline: none;
+  border-color: var(--cyan);
+  background-color: #ffffff;
+}
+
+.bricdev-products-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+@media (min-width: 640px) {
+  .bricdev-products-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.bricdev-product-card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 1px 3px rgba(20, 38, 84, 0.05);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+  min-width: 0;
+}
+
+.bricdev-product-foot {
+  padding-top: 12px;
+  border-top: 1px solid #f1f5f9;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.bricdev-whatsapp-preview {
+  background-color: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  border-radius: 12px;
+  padding: 12px 14px;
+  font-size: 0.75rem;
+  line-height: 1.5;
+  color: var(--navy);
+  white-space: pre-wrap;
+  word-break: break-word;
+  margin: 0;
+}
+
+.cat-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+@media (min-width: 640px) {
+  .cat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .cat-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+
+.cat-item-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 14px;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.cat-item-card:hover {
+  box-shadow: 0 10px 22px rgba(15, 23, 42, 0.08);
+  transform: translateY(-2px);
+}
+
+.cat-item-thumb {
+  height: 145px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-bottom: 12px;
+  border: 1px solid rgba(15, 23, 42, 0.06);
+}
+
+.cat-item-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.cat-pill-cat {
+  background-color: #f3e8ff;
+  color: #6b21a8;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 6px;
+}
+
+.cat-pill-brand {
+  background-color: #e2e8f0;
+  color: #334155;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 6px;
+  text-transform: uppercase;
+}
+
+.cat-item-name {
+  margin: 0 0 6px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #0f172a;
+  line-height: 1.3;
+}
+
+.cat-item-desc {
+  margin: 0 0 12px;
+  font-size: 0.78rem;
+  color: #64748b;
+  line-height: 1.45;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.cat-item-price-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.cat-item-price {
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--terracotta);
+}
+
+.cat-stock-badge {
+  font-size: 0.6875rem;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 6px;
+}
+
+.cat-stock-low {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.cat-stock-ok {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.cat-stock-out {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+.cat-add-btn {
+  width: 100%;
+  height: 38px;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--terracotta);
+  color: #ffffff;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.cat-add-btn:hover:not(:disabled) {
+  background-color: var(--terracotta-hover);
+}
+
+.cat-add-btn:disabled {
+  background-color: #cbd5e1;
+  color: #475569;
+  cursor: not-allowed;
+}
+
+/* Floating Cart Button */
+.cat-fab-cart {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 40;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: none;
+  background-color: var(--terracotta);
+  color: #ffffff;
+  box-shadow: 0 10px 25px rgba(154, 84, 60, 0.38);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.cat-fab-badge {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background-color: #dc2626;
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Slide-over Cart Drawer */
+.cat-drawer-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background-color: rgba(15, 23, 42, 0.48);
+  display: flex;
+  justify-content: flex-end;
+}
+
+.cat-drawer-panel {
+  width: 100%;
+  max-width: 400px;
+  height: 100%;
+  background-color: #ffffff;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow-y: auto;
+  box-shadow: -8px 0 30px rgba(15, 23, 42, 0.18);
+}
+
+.cat-drawer-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.cat-drawer-items {
+  margin-top: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cat-drawer-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.cat-qty-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.cat-qty-btn {
+  width: 24px;
+  height: 24px;
+  border: 1px solid #cbd5e1;
+  background-color: #ffffff;
+  border-radius: 4px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.cat-remove-link {
+  display: block;
+  margin-top: 6px;
+  background: none;
+  border: none;
+  padding: 0;
+  color: var(--terracotta);
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cat-whatsapp-box {
+  background-color: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 0.72rem;
+  line-height: 1.5;
+  color: #0f172a;
+  white-space: pre-wrap;
+  margin: 10px 0 0;
+}
+
+.cat-send-wa-btn {
+  width: 100%;
+  height: 44px;
+  border: none;
+  border-radius: 10px;
+  background-color: var(--terracotta);
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  margin-top: 12px;
+}
+
+/* Ajustes de catálogo dentro del marco móvil (.is-mobile) */
+.bricdev-device-frame.is-mobile .cat-grid,
+.bricdev-device-frame.is-mobile .cat-toolbar,
+.bricdev-device-frame.is-mobile .bricdev-products-grid {
+  grid-template-columns: 1fr;
+}
+
+.bricdev-device-frame.is-mobile .cat-store-shell {
+  padding: 16px 14px 24px;
+}
+
+/* Demo 3 Landing */
+.bricdev-landing-hero {
+  background-color: #ffffff;
+  border: 1px solid var(--border-subtle);
+  border-radius: 16px;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 1024px) {
+  .bricdev-landing-hero {
+    grid-template-columns: repeat(12, 1fr);
+  }
+
+  .bricdev-landing-left {
+    grid-column: span 7 / span 7;
+  }
+
+  .bricdev-landing-right {
+    grid-column: span 5 / span 5;
+  }
+}
+
+.bricdev-landing-left {
+  padding: 24px;
+}
+
+.bricdev-landing-right {
+  background-color: var(--navy);
+  color: #ffffff;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.bricdev-services-3 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+/* ==========================================================================
+   DEMO 3: VISTA PREVIA INTERACTIVA DE WEB CORPORATIVA + ESTRUCTURA
+   ========================================================================== */
+.corp-preview-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.corp-viewport-box {
+  margin: 0 auto;
+  border: 2px solid #cbd5e1;
+  border-radius: 18px;
+  overflow: hidden;
+  background-color: #ffffff;
+  box-shadow: 0 12px 28px rgba(20, 38, 84, 0.08);
+  transition: max-width 0.25s ease;
+}
+
+.corp-viewport-box.is-desktop {
+  max-width: 100%;
+}
+
+.corp-viewport-box.is-mobile {
+  max-width: 390px;
+}
+
+.corp-mock-browser-bar {
+  background-color: #f1f5f9;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 8px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.72rem;
+  color: #64748b;
+}
+
+.corp-mock-dots {
+  display: flex;
+  gap: 6px;
+}
+
+.corp-mock-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background-color: #cbd5e1;
+}
+
+.corp-mock-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 22px;
+  border-bottom: 1px solid #f1f5f9;
+  background-color: #ffffff;
+}
+
+.corp-mock-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #475569;
+}
+
+.corp-mock-hero {
+  padding: 28px 22px;
+  background: linear-gradient(135deg, #142654 0%, #1d397d 100%);
+  color: #ffffff;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+@media (min-width: 768px) {
+  .corp-viewport-box.is-desktop .corp-mock-hero {
+    grid-template-columns: 1.4fr 0.9fr;
+    align-items: center;
+    padding: 34px 28px;
+  }
+}
+
+.corp-mock-metrics {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.corp-mock-metric-card {
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.corp-mock-body {
+  padding: 24px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.corp-mock-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+/* Selector global Escritorio / Móvil + Marco adaptable */
+.bricdev-header-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.bricdev-viewport-switch {
+  display: inline-flex;
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 12px;
+  padding: 3px;
+}
+
+.bricdev-viewport-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border: none;
+  border-radius: 9px;
+  padding: 7px 11px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+  background: transparent;
+  color: #e2e8f0;
+}
+
+.bricdev-viewport-btn.is-active {
+  background-color: var(--amber);
+  color: var(--navy);
+}
+
+.bricdev-device-frame {
+  margin: 0 auto;
+  transition: max-width 0.25s ease, border-radius 0.25s ease, box-shadow 0.25s ease;
+}
+
+.bricdev-device-frame.is-desktop {
+  max-width: 100%;
+}
+
+.bricdev-device-frame.is-mobile {
+  max-width: 390px;
+  border: 2px solid #cbd5e1;
+  border-radius: 26px;
+  padding: 12px;
+  background-color: #ffffff;
+  box-shadow: 0 16px 36px rgba(20, 38, 84, 0.14);
+}
+
+/* Vista previa interna de Web Corporativa */
+.corp-preview-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.corp-mock-card {
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+.corp-mock-metric {
+  background-color: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.corp-mock-grid {
+  padding: 18px 20px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.bricdev-device-frame.is-desktop .corp-mock-grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.corp-mock-item {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 12px;
+}
+
+/* Maqueta / Wireframe estructurado por secciones */
+.web-struct-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.web-struct-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.web-mockup-shell {
+  border: 2px solid #cbd5e1;
+  border-radius: 16px;
+  overflow: hidden;
+  background-color: #ffffff;
+  box-shadow: 0 10px 26px rgba(20, 38, 84, 0.07);
+}
+
+.web-zone {
+  padding: 16px 20px;
+  border-bottom: 1px dashed #cbd5e1;
+}
+
+.web-zone:last-child {
+  border-bottom: none;
+}
+
+.web-zone-tag {
+  display: inline-block;
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background-color: #e2e8f0;
+  color: #142654;
+  margin-bottom: 8px;
+}
+
+.web-mockup-shell.is-wireframe .web-zone {
+  background-color: #f8fafc;
+}
+
+.web-mockup-shell.is-wireframe .web-wire-box {
+  border: 1.5px dashed #94a3b8;
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.web-mock-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.web-mock-menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #475569;
+}
+
+.web-mock-hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+  padding: 22px 20px;
+  background: linear-gradient(135deg, #142654 0%, #1d397d 100%);
+  color: #ffffff;
+}
+
+.web-mockup-shell.is-wireframe .web-mock-hero-grid {
+  background: #f1f5f9;
+  color: #142654;
+}
+
+.bricdev-device-frame.is-desktop .web-mock-hero-grid {
+  grid-template-columns: 1.45fr 0.85fr;
+  align-items: center;
+}
+
+.web-mock-3col {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.bricdev-device-frame.is-desktop .web-mock-3col {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.web-mock-cta-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 20px;
+  background-color: #0f172a;
+  color: #ffffff;
+}
+
+.web-mockup-shell.is-wireframe .web-mock-cta-strip {
+  background-color: #e2e8f0;
+  color: #142654;
+}
+
+.bricdev-device-frame.is-mobile .web-mock-hero-grid,
+.bricdev-device-frame.is-mobile .web-mock-3col {
+  grid-template-columns: 1fr;
+}
+/* ==========================================================================
+   FORZAR DISEÑO 100% MÓVIL DENTRO DEL MARCO .is-mobile (390px)
+   ========================================================================== */
+.bricdev-device-frame.is-mobile {
+  max-width: 390px;
+  width: 100%;
+  border: 3px solid #142654;
+  border-radius: 28px;
+  padding: 14px;
+  background-color: #f4f7fb;
+  box-shadow: 0 18px 40px rgba(20, 38, 84, 0.16);
+  overflow-x: hidden;
+}
+
+.bricdev-device-frame.is-mobile .bricdev-card {
+  padding: 16px;
+}
+
+.bricdev-device-frame.is-mobile .bricdev-h1 {
+  font-size: 1.35rem;
+}
+
+.bricdev-device-frame.is-mobile .bricdev-banner-top,
+.bricdev-device-frame.is-mobile .corp-preview-bar,
+.bricdev-device-frame.is-mobile .cat-store-top {
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.bricdev-device-frame.is-mobile .bricdev-role-box {
+  align-items: flex-start;
+  width: 100%;
+}
+
+/* KPIs de 4 columnas -> 2 columnas compactas en móvil */
+.bricdev-device-frame.is-mobile .bricdev-kpi-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.bricdev-device-frame.is-mobile .bricdev-kpi-item {
+  padding: 10px;
+}
+
+.bricdev-device-frame.is-mobile .bricdev-kpi-value {
+  font-size: 1.15rem;
+}
+
+/* Grillas principales (12 cols -> 1 col apilada) */
+.bricdev-device-frame.is-mobile .bricdev-split-grid {
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.bricdev-device-frame.is-mobile .bricdev-col-7,
+.bricdev-device-frame.is-mobile .bricdev-col-5 {
+  grid-column: span 1 / span 1;
+  min-width: 0;
+}
+
+/* Tarjetas de habitaciones, productos, servicios y formularios -> 1 columna */
+.bricdev-device-frame.is-mobile .bricdev-rooms-grid,
+.bricdev-device-frame.is-mobile .bricdev-products-grid,
+.bricdev-device-frame.is-mobile .cat-grid,
+.bricdev-device-frame.is-mobile .cat-toolbar,
+.bricdev-device-frame.is-mobile .bricdev-services-3,
+.bricdev-device-frame.is-mobile .bricdev-form-row-2,
+.bricdev-device-frame.is-mobile .corp-mock-hero,
+.bricdev-device-frame.is-mobile .corp-mock-grid {
+  grid-template-columns: 1fr;
+}
+
+/* Evita que los botones internos se aplasten o salgan */
+.bricdev-device-frame.is-mobile .bricdev-mode-toggle {
+  grid-template-columns: 1fr;
+}
+
+.bricdev-device-frame.is-mobile .bricdev-segmented {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.bricdev-device-frame.is-mobile .bricdev-segmented-btn {
+  justify-content: center;
+  padding: 7px 8px;
+  font-size: 0.72rem;
+}
+
+@media (min-width: 768px) {
+  .corp-viewport-box.is-desktop .corp-mock-cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.corp-mock-service {
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 14px;
+  background-color: #f8fafc;
+}
+
+@media (min-width: 768px) {
+  .bricdev-services-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

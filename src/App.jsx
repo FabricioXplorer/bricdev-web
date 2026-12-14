@@ -7,6 +7,7 @@ import Services from './pages/Services';
 import Portafolio from './pages/Portafolio';
 import Contact from './pages/Contact';
 import Nosotros from './pages/Nosotros';
+import BricDevMultiDemoShowcase from './components/BricDevMultiDemoShowcase';
 
 function App() {
   return (
@@ -19,6 +20,7 @@ function App() {
         <Route path="/portafolio" element={<Portafolio />} />
         <Route path="/contactos" element={<Contact />} />
         <Route path="/nosotros" element={<Nosotros />} />
+        <Route path="/demos" element={<BricDevMultiDemoShowcase />} />
       </Routes>
     </Router>
   );
