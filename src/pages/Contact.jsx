@@ -3,24 +3,25 @@ import {
   FaWhatsapp,
   FaEnvelope,
   FaMapMarkerAlt,
-  FaGithub,
-  FaLinkedin,
+
 } from 'react-icons/fa';
 import './Contact.css';
 
+// Reemplaza por tu número real de Bolivia: 591 + 8 dígitos (sin "+" ni espacios)
+const WHATSAPP_PHONE = '59177116311';
+
 function Contact() {
   const location = useLocation();
-  const planSeleccionado = location.state?.planSeleccionado || 'Información General';
+  const planSeleccionado =
+    location.state?.planSeleccionado || 'Información General';
 
   const handleWhatsApp = (plan = planSeleccionado) => {
-    // Reemplaza por tu número real en formato internacional sin "+" ni espacios (ej. 5917XXXXXXXX)
-    const phone = '591XXXXXXXX';
-    const message = `Hola BricDev! Me gustaría consultar sobre: ${plan}.`;
-    window.open(
-      `https://wa.me/${phone}?text=${encodeURIComponent(message)}`,
-      '_blank',
-      'noopener,noreferrer'
-    );
+    const cleanPhone = WHATSAPP_PHONE.replace(/\D/g, '');
+    const topic = typeof plan === 'string' ? plan : planSeleccionado;
+    const message = `Hola BricDev! Me gustaría consultar sobre: ${topic}.`;
+    const url = `https://api.whatsapp.com/send?phone=${cleanPhone}&text=${encodeURIComponent(message)}`;
+
+    window.open(url, '_blank', 'noopener,noreferrer');
   };
 
   return (
@@ -38,13 +39,13 @@ function Contact() {
 
           {location.state?.planSeleccionado && (
             <div className="selected-plan-banner">
-              Consulta enfocada en: <strong>{location.state.planSeleccionado}</strong>
+              Consulta enfocada en:{' '}
+              <strong>{location.state.planSeleccionado}</strong>
             </div>
           )}
         </header>
 
         <div className="contact-grid">
-          {/* Tarjeta principal de WhatsApp */}
           <div
             className="contact-card whatsapp-card"
             onClick={() => handleWhatsApp(planSeleccionado)}
@@ -69,7 +70,6 @@ function Contact() {
             </button>
           </div>
 
-          {/* Lista de información de contacto */}
           <div className="contact-info-list">
             <div className="info-item">
               <div className="info-icon-box">
@@ -77,7 +77,7 @@ function Contact() {
               </div>
               <div className="info-text">
                 <h4>Correo Electrónico</h4>
-                <a href="mailto:contacto@bricdev.com">contacto@bricdev.com</a>
+                <a href="mailto:contacto@bricdev.com">bricdev.bo@gmail.com</a>
               </div>
             </div>
 
@@ -89,27 +89,6 @@ function Contact() {
                 <h4>Ubicación</h4>
                 <p>Sucre, Bolivia</p>
               </div>
-            </div>
-
-            <div className="social-links-container">
-              <a
-                href="https://github.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="social-link"
-                aria-label="GitHub"
-              >
-                <FaGithub />
-              </a>
-              <a
-                href="https://linkedin.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="social-link"
-                aria-label="LinkedIn"
-              >
-                <FaLinkedin />
-              </a>
             </div>
           </div>
         </div>

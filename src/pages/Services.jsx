@@ -16,7 +16,7 @@ function Services() {
     {
       title: 'Página Web Express',
       icon: <FaGlobe />,
-      price: '1,500 Bs',
+      price: 'Desde 1,500 Bs',
       subtitle: 'PRESENCIA RÁPIDA Y CLARA EN INTERNET',
       features: [
         'Diseño moderno y fluido en una sola página (One-Page).',
@@ -28,7 +28,7 @@ function Services() {
     {
       title: 'Web Corporativa',
       icon: <FaLayerGroup />,
-      price: '2,500 Bs',
+      price: 'Desde 2,500 Bs',
       subtitle: 'ORDEN Y ESTRUCTURA PARA TU NEGOCIO',
       features: [
         'Formato multi-sección para presentar servicios, proyectos o galerías.',
@@ -41,7 +41,7 @@ function Services() {
     {
       title: 'Catálogo Digital',
       icon: <FaWhatsapp />,
-      price: '3,000 Bs',
+      price: 'Desde 3,000 Bs',
       subtitle: 'VENTAS Y PEDIDOS DIRECTO POR WHATSAPP',
       features: [
         'Galería de productos organizada por categorías.',
