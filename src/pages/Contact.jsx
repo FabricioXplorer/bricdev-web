@@ -77,7 +77,7 @@ function Contact() {
               </div>
               <div className="info-text">
                 <h4>Correo Electrónico</h4>
-                <a href="mailto:contacto@bricdev.com">bricdev.bo@gmail.com</a>
+                <a href="mailto:bricdev.bo@gmail.com">bricdev.bo@gmail.com</a>
               </div>
             </div>
 
